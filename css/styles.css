@@ -1,0 +1,204 @@
+/* Mekong Coco Chips — Eco-Export Theme Styles */
+:root {
+  --forest: #1B4332;
+  --forest-dark: #122E22;
+  --leaf: #2D6A4F;
+  --leaf-light: #40916C;
+  --sage-soft: #E9F2EC;
+  --cream: #FAF9F6;
+  --cream-warm: #F3EFE6;
+  --amber: #D97706;
+  --amber-hover: #B45309;
+  --amber-soft: #FEF3C7;
+  --ink: #1C2520;
+  --muted: #526158;
+  --border: #E5E0D5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--cream);
+  color: var(--ink);
+}
+
+.font-display {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.bg-botanical {
+  background-color: var(--forest);
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(64, 145, 108, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(217, 119, 6, 0.14) 0%, transparent 45%);
+}
+
+.nav-tab {
+  position: relative;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-tab.active {
+  color: var(--forest);
+  font-weight: 600;
+}
+
+.nav-tab.active::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: -2px;
+  height: 2.5px;
+  border-radius: 9999px;
+  background-color: var(--amber);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.view-animate {
+  animation: fadeSlideUp 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.eco-card {
+  transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+.eco-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px -12px rgba(27, 67, 50, 0.12);
+  border-color: rgba(45, 106, 79, 0.35);
+}
+
+.size-pill {
+  transition: all 0.16s ease;
+}
+
+.size-pill.selected {
+  background-color: var(--forest);
+  color: #ffffff;
+  border-color: var(--forest);
+  box-shadow: 0 2px 6px rgba(27, 67, 50, 0.2);
+}
+
+.drawer-backdrop {
+  transition: opacity 0.25s ease;
+}
+
+.drawer-panel {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.toast-item {
+  animation: toastIn 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.coa-stamp {
+  border: 2.5px double #1B4332;
+  color: #1B4332;
+  transform: rotate(-5deg);
+  letter-spacing: 0.08em;
+}
+
+.bep-bar {
+  transition: width 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3EFE6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4CDBE;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2D6A4F;
+}
+
+.pin-box:focus {
+  outline: none;
+  border-color: var(--amber);
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.18);
+}
+
+@media print {
+  header {
+    position: static !important;
+  }
+  .bg-botanical {
+    background-image: none !important;
+    background-color: #1B4332 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body.printing-label > *:not(#pallet-qr-modal-root) {
+    display: none !important;
+  }
+  body.printing-label #pallet-qr-modal-root {
+    position: static !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+  body.printing-label #pallet-qr-modal-content {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+  }
+  body.printing-quote > *:not(#quote-modal-root) {
+    display: none !important;
+  }
+  body.printing-quote #quote-modal-root {
+    position: static !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+  body.printing-quote #quote-modal-content {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+  }
+  body.printing-coa .no-print,
+  body.printing-coa header,
+  body.printing-coa footer,
+  body.printing-coa .bg-botanical,
+  body.printing-coa #coa-controls-bar {
+    display: none !important;
+  }
+  body.printing-coa #coa-printable-sheet {
+    border: 2px solid #1B4332 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}

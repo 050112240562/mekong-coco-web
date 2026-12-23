@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="55%" stop-color="#2D6A4F"/>
+      <stop offset="100%" stop-color="#153527"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="78%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#D97706" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1B4332" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chipDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A1622D"/>
+      <stop offset="100%" stop-color="#6B3E1B"/>
+    </linearGradient>
+    <linearGradient id="chipWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8823B"/>
+      <stop offset="100%" stop-color="#8B5120"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#74C69D"/>
+      <stop offset="100%" stop-color="#2D6A4F"/>
+    </linearGradient>
+    <linearGradient id="tableGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5EFE6"/>
+      <stop offset="100%" stop-color="#E7DEC9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep forest greenhouse backdrop -->
+  <rect width="960" height="600" fill="url(#bgSky)"/>
+  <rect width="960" height="600" fill="url(#sunGlow)"/>
+
+  <!-- Subtle greenhouse architectural arches -->
+  <g stroke="#95D5B2" stroke-opacity="0.14" stroke-width="2">
+    <path d="M60 440 C60 120, 440 80, 440 440"/>
+    <path d="M260 440 C260 100, 700 60, 700 440"/>
+    <path d="M520 440 C520 120, 900 90, 900 440"/>
+    <line x1="0" y1="220" x2="960" y2="220"/>
+    <line x1="0" y1="330" x2="960" y2="330"/>
+  </g>
+
+  <!-- Coconut palm fronds silhouette top-left & top-right -->
+  <g fill="#40916C" fill-opacity="0.26">
+    <path d="M-20 40 Q140 20 260 120 Q160 85 60 110 Q150 110 220 185 Q120 140 20 165 Z"/>
+    <path d="M980 20 Q820 45 710 150 Q805 105 900 125 Q810 135 745 215 Q850 165 960 185 Z"/>
+  </g>
+
+  <!-- Warm sunlit display surface -->
+  <path d="M0 415 Q480 390 960 415 L960 600 L0 600 Z" fill="url(#tableGrad)"/>
+  <path d="M0 415 Q480 390 960 415" stroke="#D97706" stroke-opacity="0.28" stroke-width="2"/>
+
+  <!-- Left: Pressed 5kg Eco Block -->
+  <g transform="translate(95, 290)">
+    <ellipse cx="128" cy="182" rx="135" ry="22" fill="#1B4332" fill-opacity="0.14"/>
+    <!-- Top face -->
+    <polygon points="18,45 128,6 238,45 128,84" fill="#BA7B40"/>
+    <!-- Left face -->
+    <polygon points="18,45 128,84 128,176 18,137" fill="#8D5524"/>
+    <!-- Right face -->
+    <polygon points="238,45 128,84 128,176 238,137" fill="#6F411A"/>
+    <!-- Kraft green band -->
+    <polygon points="62,29 94,18 204,57 172,68" fill="#1B4332"/>
+    <polygon points="172,68 204,57 204,149 172,160" fill="#122E22"/>
+    <polygon points="62,29 94,18 94,18 62,29" fill="#2D6A4F"/>
+    <!-- Subtle texture dots -->
+    <g fill="#FDE68A" fill-opacity="0.22">
+      <rect x="42" y="78" width="12" height="6" rx="2" transform="rotate(19 42 78)"/>
+      <rect x="76" y="102" width="15" height="7" rx="2" transform="rotate(19 76 102)"/>
+      <rect x="52" y="122" width="10" height="5" rx="2" transform="rotate(19 52 122)"/>
+      <rect x="142" y="110" width="14" height="6" rx="2" transform="rotate(-19 142 110)"/>
+      <rect x="208" y="88" width="12" height="6" rx="2" transform="rotate(-19 208 88)"/>
+    </g>
+    <!-- Gold leaf seal on band -->
+    <circle cx="188" cy="108" r="10" fill="#D97706" fill-opacity="0.9"/>
+    <path d="M184 110 C184 103 192 103 192 110 C190 113 186 113 184 110 Z" fill="#FAF9F6"/>
+  </g>
+
+  <!-- Center-Right: Ceramic planter with thriving Orchid / Monstera in Coco Chips -->
+  <g transform="translate(470, 115)">
+    <ellipse cx="165" cy="368" rx="155" ry="26" fill="#1B4332" fill-opacity="0.16"/>
+    <!-- Lush botanical leaves -->
+    <path d="M165 210 C120 130, 50 110, 45 45 C105 50, 155 100, 165 185 Z" fill="url(#leafGrad)"/>
+    <path d="M165 210 C210 120, 290 95, 305 30 C235 35, 180 95, 165 185 Z" fill="#52B788"/>
+    <path d="M165 215 C165 110, 155 45, 185 8 C215 55, 200 130, 175 215 Z" fill="#74C69D"/>
+    <path d="M160 220 C110 180, 35 190, 15 145 C75 135, 130 165, 165 210 Z" fill="#40916C"/>
+    <path d="M170 220 C225 180, 295 190, 325 148 C265 135, 210 165, 170 210 Z" fill="#2D6A4F"/>
+    <!-- Leaf veins -->
+    <g stroke="#FAF9F6" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round">
+      <path d="M165 195 Q115 115 62 62"/>
+      <path d="M167 195 Q220 110 284 48"/>
+      <path d="M170 200 Q175 105 184 26"/>
+    </g>
+
+    <!-- Warm terracotta-cream planter pot -->
+    <path d="M72 238 L258 238 L234 358 C232 368 220 374 206 374 L124 374 C110 374 98 368 96 358 Z" fill="#FAF9F6" stroke="#D5CCB8" stroke-width="2"/>
+    <rect x="64" y="218" width="202" height="24" rx="10" fill="#1B4332"/>
+    <!-- Mound of Coco Husk Chips inside pot -->
+    <g>
+      <rect x="86" y="198" width="28" height="22" rx="6" transform="rotate(-12 86 198)" fill="url(#chipWarm)"/>
+      <rect x="114" y="192" width="32" height="24" rx="6" transform="rotate(8 114 192)" fill="url(#chipDark)"/>
+      <rect x="148" y="190" width="30" height="24" rx="6" transform="rotate(-5 148 190)" fill="url(#chipWarm)"/>
+      <rect x="180" y="194" width="32" height="23" rx="6" transform="rotate(14 180 194)" fill="url(#chipDark)"/>
+      <rect x="212" y="198" width="26" height="20" rx="5" transform="rotate(-9 212 198)" fill="url(#chipWarm)"/>
+    </g>
+    <!-- Minimal brand stripe on pot -->
+    <line x1="110" y1="305" x2="220" y2="305" stroke="#D97706" stroke-width="3" stroke-linecap="round" stroke-opacity="0.7"/>
+  </g>
+
+  <!-- Foreground scattered uniform Coco Husk Chips (15-25mm chunks) -->
+  <g>
+    <rect x="330" y="458" width="38" height="26" rx="6" transform="rotate(-14 330 458)" fill="url(#chipWarm)" stroke="#5C3414" stroke-opacity="0.25"/>
+    <rect x="372" y="472" width="42" height="28" rx="7" transform="rotate(9 372 472)" fill="url(#chipDark)" stroke="#5C3414" stroke-opacity="0.25"/>
+    <rect x="422" y="454" width="36" height="25" rx="6" transform="rotate(-6 422 454)" fill="url(#chipWarm)"/>
+    <rect x="352" y="498" width="40" height="27" rx="6" transform="rotate(18 352 498)" fill="#B57335"/>
+    <rect x="404" y="494" width="38" height="26" rx="6" transform="rotate(-18 404 494)" fill="url(#chipDark)"/>
+    <rect x="454" y="486" width="34" height="24" rx="6" transform="rotate(12 454 486)" fill="url(#chipWarm)"/>
+    <rect x="292" y="486" width="32" height="22" rx="5" transform="rotate(10 292 486)" fill="#9E5E28"/>
+    <rect x="780" y="472" width="36" height="24" rx="6" transform="rotate(-11 780 472)" fill="url(#chipWarm)"/>
+    <rect x="822" y="488" width="38" height="25" rx="6" transform="rotate(14 822 488)" fill="url(#chipDark)"/>
+    <rect x="752" y="498" width="30" height="21" rx="5" transform="rotate(7 752 498)" fill="#BA7B40"/>
+  </g>
+</svg>

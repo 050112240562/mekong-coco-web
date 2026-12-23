@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mekong Coco Chips — Coco Chips Sạch EC | CÔNG TY TNHH NÔNG NGHIỆP CÔNG NGHỆ CAO MEKONG COCO</title>
+  <meta name="description" content="Mekong Coco Chips — Coco Chips Sạch EC. Sản xuất và cung ứng giá thể dừa chip Washed Low EC & Ca-Buffered tại Bến Tre cho nhà kính, vườn lan và xuất khẩu container." />
+
+  <!-- Google Fonts: Be Vietnam Pro & Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#1B4332',
+              dark: '#122E22',
+              light: '#2D6A4F'
+            },
+            leaf: {
+              DEFAULT: '#2D6A4F',
+              soft: '#40916C',
+              pale: '#E9F2EC'
+            },
+            cream: {
+              DEFAULT: '#FAF9F6',
+              warm: '#F3EFE6'
+            },
+            terracotta: {
+              DEFAULT: '#D97706',
+              dark: '#B45309',
+              soft: '#FEF3C7'
+            }
+          },
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'sans-serif'],
+            display: ['"Lora"', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Theme Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-cream text-[#1C2520] antialiased selection:bg-forest selection:text-white">
+
+  <!-- ==================== CUSTOMER PORTAL SHELL ==================== -->
+  <div id="customer-shell" class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-forest-dark text-white/85 text-xs border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-9 py-1.5 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0 overflow-hidden">
+          <span class="inline-flex items-center gap-1.5 shrink-0">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-terracotta"></i>
+            <span class="hidden sm:inline" data-i18n="top_factory">Nhà máy Giao Long, Bến Tre · Văn phòng TP.HCM</span>
+            <span class="sm:hidden" data-i18n="top_factory_short">Nhà máy Bến Tre</span>
+          </span>
+          <span class="hidden lg:inline text-white/30">|</span>
+          <span class="hidden lg:inline-flex items-center gap-1.5 shrink-0">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-terracotta"></i>
+            <span data-i18n="top_hotline">Hotline B2B: 1900 6842</span>
+          </span>
+          <span class="hidden xl:inline text-white/30">|</span>
+          <span class="hidden xl:inline-flex items-center gap-1.5 text-emerald-200/90 truncate">
+            <i data-lucide="badge-percent" class="w-3.5 h-3.5 text-terracotta shrink-0"></i>
+            <span class="truncate" data-i18n="top_discount">Chiết khấu B2B: 5% từ 5tr · 8% từ 3 pallet</span>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <div id="customer-lang-toggle"></div>
+          <button
+            id="open-staff-pin-btn"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded text-[11px] font-medium text-white/75 hover:text-white hover:bg-white/10 transition shrink-0"
+            title="Khu vực điều hành dành cho nhân sự Mekong Coco"
+          >
+            <i data-lucide="lock" class="w-3 h-3 text-amber-300/80"></i>
+            <span data-i18n="top_staff_btn">Cổng Nội Bộ (Nhân viên)</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Sticky Navigation Header -->
+    <header class="sticky top-0 z-30 bg-cream/95 backdrop-blur-md border-b border-[#E5E0D5]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="h-18 py-3 flex items-center justify-between gap-4">
+          <!-- Brand Logo -->
+          <button type="button" onclick="MekongApp.navigate('home')" class="flex items-center gap-3 text-left group">
+            <div class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shadow-sm group-hover:bg-leaf transition">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </div>
+            <div>
+              <div class="font-display font-bold text-lg sm:text-xl leading-none text-forest tracking-tight">
+                Mekong <span class="text-terracotta">Coco Chips</span>
+              </div>
+              <div class="text-[11px] font-semibold text-[#526158] tracking-wide mt-0.5" data-i18n="brand_tagline">
+                Coco Chips Sạch EC
+              </div>
+            </div>
+          </button>
+
+          <!-- 5 Main Customer Tabs (Desktop) -->
+          <nav class="hidden lg:flex items-center gap-1" aria-label="Điều hướng chính">
+            <button type="button" data-tab="home" data-i18n="nav_home" class="nav-tab px-3.5 py-2 text-sm text-[#43534A] hover:text-forest rounded-lg">
+              Trang chủ
+            </button>
+            <button type="button" data-tab="products" data-i18n="nav_products" class="nav-tab px-3.5 py-2 text-sm text-[#43534A] hover:text-forest rounded-lg">
+              Sản phẩm
+            </button>
+            <button type="button" data-tab="quality" data-i18n="nav_quality" class="nav-tab px-3.5 py-2 text-sm text-[#43534A] hover:text-forest rounded-lg">
+              Chính sách Chất lượng
+            </button>
+            <button type="button" data-tab="contact" data-i18n="nav_contact" class="nav-tab px-3.5 py-2 text-sm text-[#43534A] hover:text-forest rounded-lg">
+              Liên hệ &amp; Nhà máy
+            </button>
+            <button type="button" data-tab="orders" class="nav-tab px-3.5 py-2 text-sm text-[#43534A] hover:text-forest rounded-lg inline-flex items-center gap-1.5">
+              <span data-i18n="nav_orders">Tra cứu Đơn hàng</span>
+              <span id="nav-orders-count" class="text-[11px] font-semibold px-1.5 py-0.5 rounded-full bg-leaf-pale text-forest">0</span>
+            </button>
+          </nav>
+
+          <!-- Cart Trigger + Mobile Menu -->
+          <div class="flex items-center gap-2.5">
+            <button
+              id="open-cart-btn"
+              type="button"
+              class="relative inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-forest hover:bg-leaf text-white text-sm font-semibold shadow-sm transition"
+            >
+              <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+              <span class="hidden sm:inline" data-i18n="cart_btn">Giỏ hàng</span>
+              <span id="header-cart-badge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-terracotta text-white text-xs font-bold">0</span>
+            </button>
+
+            <button
+              id="mobile-menu-toggle"
+              type="button"
+              class="lg:hidden p-2.5 rounded-xl border border-[#E5E0D5] bg-white text-forest hover:bg-cream-warm"
+              aria-label="Mở menu"
+            >
+              <i data-lucide="menu" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Navigation Bar -->
+        <div id="mobile-nav" class="hidden lg:hidden pb-3 pt-1 border-t border-[#E5E0D5]">
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-1.5 pt-2">
+            <button type="button" data-tab="home" data-i18n="nav_home" class="mobile-tab-btn px-3 py-2 text-xs font-medium rounded-lg text-left text-[#43534A] hover:bg-leaf-pale">Trang chủ</button>
+            <button type="button" data-tab="products" data-i18n="nav_products" class="mobile-tab-btn px-3 py-2 text-xs font-medium rounded-lg text-left text-[#43534A] hover:bg-leaf-pale">Sản phẩm</button>
+            <button type="button" data-tab="quality" data-i18n="nav_quality_short" class="mobile-tab-btn px-3 py-2 text-xs font-medium rounded-lg text-left text-[#43534A] hover:bg-leaf-pale">Chất lượng &amp; COA</button>
+            <button type="button" data-tab="contact" data-i18n="nav_contact" class="mobile-tab-btn px-3 py-2 text-xs font-medium rounded-lg text-left text-[#43534A] hover:bg-leaf-pale">Liên hệ &amp; Nhà máy</button>
+            <button type="button" data-tab="orders" data-i18n="nav_orders" class="mobile-tab-btn px-3 py-2 text-xs font-medium rounded-lg text-left text-[#43534A] hover:bg-leaf-pale">Tra cứu Đơn hàng</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View Root -->
+    <main id="app-main" class="flex-1"></main>
+
+    <!-- Footer -->
+    <footer class="bg-forest-dark text-white/80 mt-16 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="lg:col-span-2">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-9 h-9 rounded-lg bg-leaf text-white flex items-center justify-center">
+                <i data-lucide="leaf" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="font-display font-bold text-lg text-white">Mekong <span class="text-amber-400">Coco Chips</span></div>
+                <div class="text-xs text-emerald-200/85" data-i18n="brand_tagline">Coco Chips Sạch EC</div>
+              </div>
+            </div>
+            <div class="text-xs font-bold text-white/90 tracking-wide">CÔNG TY TNHH NÔNG NGHIỆP CÔNG NGHỆ CAO MEKONG COCO</div>
+            <div class="text-[11px] text-emerald-200/75 mb-3">MEKONG COCO HIGH-TECH AGRICULTURE CO., LTD</div>
+            <p class="text-sm text-white/70 max-w-md leading-relaxed" data-i18n="footer_desc">
+              Chuyên sản xuất giá thể dừa chip Washed Low EC và Ca-Buffered tại Bến Tre, cung ứng trực tiếp cho trang trại nhà kính, vườn lan, đại lý vật tư nông nghiệp và đối tác xuất khẩu.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-3" data-i18n="footer_col1">Danh mục khách hàng</h4>
+            <ul class="space-y-2 text-sm">
+              <li><button type="button" onclick="MekongApp.navigate('products')" data-i18n="footer_link_products" class="hover:text-white transition">Bảng giá Sản phẩm B2B</button></li>
+              <li><button type="button" onclick="MekongApp.navigate('quality')" data-i18n="footer_link_quality" class="hover:text-white transition">Tra cứu Phiếu Kiểm Định (COA)</button></li>
+              <li><button type="button" onclick="MekongApp.navigate('contact')" data-i18n="footer_link_contact" class="hover:text-white transition">Báo giá Container &amp; OEM</button></li>
+              <li><button type="button" onclick="MekongApp.navigate('orders')" data-i18n="footer_link_orders" class="hover:text-white transition">Tra cứu Tiến độ Đơn hàng</button></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-3" data-i18n="footer_col2">Địa chỉ &amp; Liên hệ</h4>
+            <ul class="space-y-2 text-sm text-white/75">
+              <li class="flex items-start gap-2">
+                <i data-lucide="building-2" class="w-4 h-4 text-amber-400 mt-0.5 shrink-0"></i>
+                <span data-i18n="footer_office_short">TP. Thủ Đức, TP. Hồ Chí Minh</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i data-lucide="factory" class="w-4 h-4 text-amber-400 mt-0.5 shrink-0"></i>
+                <span data-i18n="footer_factory_short">CCN Giao Long, Châu Thành, Bến Tre</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="mail" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                <span>export@mekongcoco.vn</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/55">
+          <div>© 2026 MEKONG COCO HIGH-TECH AGRICULTURE CO., LTD. All rights reserved.</div>
+          <div class="flex items-center gap-4">
+            <span>ISO 9001:2015</span>
+            <span>·</span>
+            <span>OMRI Listed</span>
+            <span>·</span>
+            <span>Bến Tre, Vietnam</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== INTERNAL STAFF PORTAL ==================== -->
+  <div id="staff-portal" class="hidden min-h-screen bg-[#F4F6F4] flex flex-col"></div>
+
+  <!-- ==================== CART SLIDE-OVER DRAWER ==================== -->
+  <div id="cart-drawer-root" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div id="cart-backdrop" class="drawer-backdrop fixed inset-0 bg-[#122E22]/50 backdrop-blur-[2px] opacity-0"></div>
+    <aside id="cart-panel" class="drawer-panel fixed top-0 right-0 h-full w-full max-w-md bg-cream shadow-2xl border-l border-[#E5E0D5] flex flex-col translate-x-full"></aside>
+  </div>
+
+  <!-- ==================== PRODUCT DETAIL MODAL ==================== -->
+  <div id="product-modal-root" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#122E22]/60 backdrop-blur-[2px]">
+    <div id="product-modal-content" class="bg-cream rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-[#E5E0D5]"></div>
+  </div>
+
+  <!-- ==================== VIETQR PAYMENT MODAL ==================== -->
+  <div id="vietqr-modal-root" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#122E22]/65 backdrop-blur-xs">
+    <div id="vietqr-modal-content" class="bg-white rounded-2xl max-w-lg w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-[#E5E0D5]"></div>
+  </div>
+
+  <!-- ==================== B2B PDF QUOTATION MODAL ==================== -->
+  <div id="quote-modal-root" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#122E22]/70 backdrop-blur-xs">
+    <div id="quote-modal-content" class="bg-white rounded-2xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-[#E5E0D5]"></div>
+  </div>
+
+  <!-- ==================== PALLET QR TRACEABILITY LABEL MODAL ==================== -->
+  <div id="pallet-qr-modal-root" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#122E22]/70 backdrop-blur-xs">
+    <div id="pallet-qr-modal-content" class="bg-white rounded-2xl max-w-xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-[#E5E0D5]"></div>
+  </div>
+
+  <!-- ==================== STAFF PIN LOCK MODAL ==================== -->
+  <div id="pin-modal-root" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#122E22]/70 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-[#E5E0D5] relative">
+      <button type="button" id="close-pin-modal" class="absolute top-4 right-4 p-1.5 rounded-lg text-[#526158] hover:bg-cream-warm">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <div class="w-12 h-12 rounded-2xl bg-forest text-white flex items-center justify-center mx-auto mb-4 shadow-sm">
+        <i data-lucide="shield-check" class="w-6 h-6 text-amber-300"></i>
+      </div>
+      <h3 class="font-display font-bold text-xl text-center text-forest" data-i18n="pin_title">Cổng Nội Bộ Mekong Coco</h3>
+      <p class="text-xs text-center text-[#526158] mt-1.5 leading-relaxed" data-i18n="pin_desc">
+        Hệ thống điều hành sản xuất, kho vận, kiểm soát QC &amp; nhân sự nhà máy Bến Tre.
+      </p>
+
+      <form id="staff-pin-form" class="mt-5">
+        <label for="staff-pin-input" class="block text-xs font-semibold text-forest uppercase tracking-wider mb-2 text-center" data-i18n="pin_label">
+          Mã PIN nhân sự
+        </label>
+        <input
+          id="staff-pin-input"
+          type="password"
+          inputmode="numeric"
+          maxlength="4"
+          autocomplete="off"
+          placeholder="• • • •"
+          class="pin-box w-full text-center text-2xl font-bold tracking-[0.55em] py-3 px-4 rounded-xl border-2 border-[#E5E0D5] bg-cream text-forest"
+        />
+        <p id="pin-error-msg" class="hidden text-xs text-red-600 text-center mt-2 font-medium" data-i18n="pin_error">
+          Mã PIN không đúng. Vui lòng kiểm tra lại.
+        </p>
+
+        <button
+          type="submit"
+          class="w-full mt-4 py-3 rounded-xl bg-forest hover:bg-leaf text-white font-semibold text-sm shadow-sm transition flex items-center justify-center gap-2"
+        >
+          <i data-lucide="unlock" class="w-4 h-4"></i>
+          <span data-i18n="pin_submit">Đăng nhập Hệ thống</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST CONTAINER ==================== -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[60] flex flex-col gap-2.5 max-w-sm w-full pointer-events-none"></div>
+
+  <!-- Public Application Scripts (Internal modules load dynamically after PIN verification) -->
+  <script src="js/data.js"></script>
+  <script src="js/qr.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/core/i18n.js"></script>
+  <script src="js/core/utils.js"></script>
+  <script src="js/views/home.js"></script>
+  <script src="js/views/products.js"></script>
+  <script src="js/views/quality.js"></script>
+  <script src="js/views/contact.js"></script>
+  <script src="js/views/orders.js"></script>
+  <script src="js/views/checkout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

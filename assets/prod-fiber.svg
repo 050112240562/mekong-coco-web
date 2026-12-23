@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bgFib" x1="0" y1="0" x2="640" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#F0E9DC"/>
+    </linearGradient>
+    <linearGradient id="fiberBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DDA15E"/>
+      <stop offset="50%" stop-color="#BC6C25"/>
+      <stop offset="100%" stop-color="#8C4E19"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bgFib)"/>
+  <circle cx="510" cy="110" r="105" fill="#D97706" fill-opacity="0.07"/>
+  <ellipse cx="320" cy="378" rx="195" ry="26" fill="#1B4332" fill-opacity="0.12"/>
+
+  <!-- Pressed Recycled Coir Fiber Bale -->
+  <g transform="translate(120, 125)">
+    <!-- Rounded bale silhouette -->
+    <rect x="34" y="46" width="318" height="190" rx="28" fill="url(#fiberBody)" stroke="#7F4616" stroke-width="2"/>
+
+    <!-- Flowing golden-brown natural coir fiber strands texture -->
+    <g stroke="#FDE68A" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round" fill="none">
+      <path d="M48 76 Q115 62 185 84 T336 74"/>
+      <path d="M44 102 Q130 120 210 96 T340 108"/>
+      <path d="M46 130 Q125 112 205 138 T338 128"/>
+      <path d="M44 158 Q140 176 220 150 T340 164"/>
+      <path d="M48 186 Q120 168 196 194 T336 184"/>
+      <path d="M52 212 Q145 224 230 206 T332 214"/>
+    </g>
+    <g stroke="#5C310E" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" fill="none">
+      <path d="M54 88 Q140 104 222 82 T334 94"/>
+      <path d="M48 144 Q138 126 218 152 T336 142"/>
+      <path d="M50 198 Q132 214 214 190 T334 200"/>
+    </g>
+
+    <!-- Two forest-green eco strapping bands -->
+    <rect x="108" y="42" width="18" height="198" rx="4" fill="#1B4332"/>
+    <rect x="260" y="42" width="18" height="198" rx="4" fill="#1B4332"/>
+
+    <!-- Eco circular tag attached to strap -->
+    <g transform="translate(158, 108)">
+      <rect x="0" y="0" width="70" height="66" rx="12" fill="#FAF9F6" stroke="#1B4332" stroke-width="2"/>
+      <path d="M35 16 C23 23 22 39 35 45 C48 39 47 23 35 16 Z" fill="#2D6A4F"/>
+      <text x="35" y="58" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="8.5" font-weight="800" fill="#1B4332">ECO FIBER</text>
+    </g>
+  </g>
+
+  <!-- Loose curly golden coir strands resting beside bale -->
+  <g transform="translate(425, 312)" stroke-linecap="round" fill="none">
+    <path d="M12 46 C42 18, 78 26, 118 44 C132 50, 148 42, 162 28" stroke="#BC6C25" stroke-width="5"/>
+    <path d="M4 58 C38 36, 86 48, 128 58 C144 62, 158 54, 172 44" stroke="#DDA15E" stroke-width="4"/>
+    <path d="M24 68 C58 52, 98 62, 140 70" stroke="#8C4E19" stroke-width="4.5"/>
+    <path d="M16 36 C46 12, 90 16, 134 32" stroke="#D97706" stroke-width="3.2"/>
+  </g>
+</svg>
