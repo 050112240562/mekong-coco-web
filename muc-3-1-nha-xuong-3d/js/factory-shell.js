@@ -82,9 +82,9 @@ export const ZONES = [
     linkedMachineId: 'eq-1',
     floorCfg: { baseHex: '#C4C8CC', borderHex: '#F59E0B', hazardStripes: true, walkwayEdge: 'south' },
     specs: [
-      '02 máy cắt vỏ dừa 500 kg/h chạy song song kết nối băng tải gân V lên máy sàng lồng quay 3 tầng.',
-      'Tách chuẩn 68% Coco Chips sạch, thu hồi 22% mụn/xơ phụ phẩm (90 kg đốt lò sấy sinh khối nội bộ).',
-      'Hệ thống máy sấy thùng quay đốt sinh khối (75–85°C tiệt trùng) & tháp hút bụi Cyclone chống cháy bụi.'
+      '02 máy băm – cắt xơ dừa công nghiệp Bình Quân B500-VT (18,5 kW, tích hợp vít tải xả liệu) nối băng tải B600 lên sàng lồng 3 tầng 4,0 kW.',
+      'Tách chuẩn 68% Coco Chips (cỡ 1–2 cm & 2–3 cm), thu hồi 22% mụn/xơ (40% = 133 tấn/năm đốt lò sấy; 60% = 190 tấn/năm bán thương mại).',
+      'Hệ thống máy sấy thùng quay đốt sinh khối SUNSAY 500 kg/giờ (75–85°C trong 25–30 phút, độ ẩm 14–17%) & quạt hút bụi Cyclone túi vải 5,5 kW.'
     ],
     rationale: 'Đặt khép kín ở cuối Vùng Thô–Bụi (250 m² — 16,7%), ngăn tuyệt đối bụi mịn phát tán sang khu ngâm xả EC và nhà vòm phơi sạch.'
   },
@@ -102,11 +102,11 @@ export const ZONES = [
     linkedMachineId: 'eq-4',
     floorCfg: { baseHex: '#BCCBD6', borderHex: '#0284C7', wetDrain: true },
     specs: [
-      '04 bể bê tông cốt thép chống thấm (4×3×2,2m = 105,6 m³) có sàn thao tác thép & hệ đường ống tuần hoàn.',
-      'Hồ lót bạt HDPE trữ 150 m³ nước ngọt/nước mưa đối phó hạn mặn mùa khô + bể lọc sinh học đạt QCVN 40.',
-      'Cụm máy rửa đảo trục vít Inox 304 & máy ép vắt tách nước cơ học giảm 40% ẩm tự do trước khi phơi sấy.'
+      '04 bể bê tông cốt thép chống thấm (4×3×2,2m = 105,6 m³) + bể lắng lọc sinh học 14,4 m³ (tổng 120 m³), bơm tuần hoàn tiết kiệm 60–65% nước.',
+      'Hồ lót bạt HDPE dày 0,75 mm trữ 150 m³ nước ngọt/nước mưa từ 1.000 m² mái tôn đối phó hạn mặn + nước thải đạt QCVN 40:2025/BTNMT.',
+      'Máy ép vắt tách nước trục vít liên tục 7,5 kW (Inox chống ăn mòn tannin) ép tách 35–40% nước tự do sau ngâm 36–48h.'
     ],
-    rationale: 'Vùng đệm Ướt 180 m² (12,0%) tạo khúc cua chữ U, hạ triệt để EC xuống < 0,5 mS/cm (và < 0,3 mS/cm cho lô Ca-Buffered).'
+    rationale: 'Vùng đệm Ướt 180 m² (12,0%) tạo khúc cua chữ U, hạ triệt để EC xuống ≤ 0,5 mS/cm (và ≤ 0,3 mS/cm cho lô Ca-Buffered).'
   },
   {
     id: 4,
@@ -122,11 +122,11 @@ export const ZONES = [
     linkedMachineId: 'eq-5',
     floorCfg: { baseHex: '#D8E0DC', borderHex: '#10B981', walkwayEdge: 'north' },
     specs: [
-      'Khung vòm thép mạ kẽm lợp màng PE 200 micron chống UV + quạt thông gió cưỡng bức hai đầu hồi.',
-      '6 giàn/luống trải phơi chip dày 8–10 cm trên sàn bê tông cách ly hoàn toàn đất cát, côn trùng & mưa tạt.',
-      'Hạ ẩm tự nhiên xuống 22–25% bằng năng lượng mặt trời trước khi sấy chốt ẩm 12–15%.'
+      'Khung vòm thép mạ kẽm lợp màng PE chống UV dày 150–200 mic có nền sân bê tông phơi sạch (hạng mục 203 triệu VNĐ).',
+      '6 giàn/luống trải phơi chip trên sàn bê tông cách ly hoàn toàn đất cát, hạt cỏ dại, côn trùng & mưa tạt.',
+      'Hạ ẩm sơ bộ bằng bức xạ mặt trời xuống 22–25% trước khi đưa vào máy sấy thùng quay chốt ẩm 14–17%.'
     ],
-    rationale: 'Phân khu rộng nhất nhà máy (350 m² — 23,3%) tận dụng tối đa bức xạ mặt trời Bến Tre, giảm sâu chi phí năng lượng sấy.'
+    rationale: 'Phân khu rộng nhất nhà máy (350 m² — 23,3%) tận dụng tối đa bức xạ mặt trời, giảm sâu chi phí năng lượng sấy.'
   },
   {
     id: 5,
@@ -142,9 +142,9 @@ export const ZONES = [
     linkedMachineId: 'eq-6',
     floorCfg: { baseHex: '#C7D8D0', borderHex: '#059669', bayGrid: true },
     specs: [
-      'Sàn sơn Epoxy công nghiệp sạch, vạch kẻ 5S chia ô pallet (Bay A–B) & kệ thép chịu lực chống hút ẩm lại.',
-      'Máy ép thủy lực 150 tấn 2 khuôn nén khối 5kg (tỷ lệ 5:1), nối chuyền bàn quấn màng co & cân sàn điện tử 1 tấn.',
-      'Kê hoàn toàn trên pallet hun trùng ISPM 15 sẵn sàng cấp chứng thư kiểm dịch thực vật (Phytosanitary).'
+      'Kho kín nền chống thấm, vạch kẻ 5S chia ô pallet (Bay A–B); 100% kiện hàng kê trên pallet gỗ hun trùng ISPM 15.',
+      'Máy ép khối thủy lực 100–120 tấn (tủ PLC bán tự động, khối 30×30×15 cm — 5 kg, nở 58–65L) nối máy co màng BS-4525, máy đóng đai KZB-I & máy may bao Newlong NP-7A.',
+      'Cân sàn điện tử 1 tấn Yaohua XK3190-A12E (cổng RS232) kiểm soát định mức 1,47 tấn vỏ/tấn TP trước khi dán tem mã vạch QR.'
     ],
     rationale: 'Nằm ở nhánh cuối dòng chảy 1 chiều chữ U (240 m² — 16,0%), cách ly 100% khỏi bụi vỏ thô để đạt chuẩn xuất khẩu đường biển.'
   },
@@ -162,9 +162,9 @@ export const ZONES = [
     linkedMachineId: 'eq-8',
     floorCfg: { baseHex: '#DDE3E8', borderHex: '#475569' },
     specs: [
-      'Phòng QC/Lab trang bị thiết bị đo EC/pH Hanna, máy đo ẩm độ, kệ lưu mẫu COA & máy in tem QR lô hàng.',
-      'Vách kính quan sát bao quát Khu bể ngâm EC, Kho thành phẩm sạch và Sân đóng Container 40HC.',
-      'Trung tâm điều hành Quản đốc kiêm QC & màn hình tổng giám sát 08 camera CCTV toàn xưởng 24/7.'
+      'Vách & trần Panel EPS cách nhiệt dày 50 mm; bộ thiết bị QC Hanna HI98331, HI98304 (EC), HI98107 (pH), máy đo ẩm TK-100W & cân Lab 3 kg/0,1 g.',
+      'Vận hành Mekong Coco WebApp trên 02 laptop Lenovo V15 G4 & máy in tem nhiệt QR Xprinter XP-350B truy xuất COA từng lô.',
+      'Hệ 08 camera IP Hikvision 2MP giám sát 24/7 khu lò sấy, kho vỏ khô (PCCC bơm Honda WB30XT + 12 bình ABC MFZL4) & cổng xuất hàng.'
     ],
     rationale: 'Đặt tinh gọn 60 m² (4,0%) ngay lõi trung tâm chữ U giúp kỹ sư QC kiểm soát đồng thời cả đầu vào xả EC lẫn đầu ra xuất hàng.'
   },
@@ -181,8 +181,8 @@ export const ZONES = [
     camOffset: { dx: -13, dy: 11.5, dz: 13 },
     linkedMachineId: 'eq-7',
     specs: [
-      'Nền bê tông mác 250 dày 20 cm có vạch dẫn hướng cho xe Container 40HC lùi thẳng từ trục QL60 vào cửa kho.',
-      'Trang bị 01 xe nâng điện đứng lái 1,5 tấn mới 100% + 02 xe nâng tay thủy lực đóng pallet không khói xả.',
+      'Nền bê tông mác 250 dày 15 cm đảm bảo tải trọng cho xe nâng điện đưa pallet hàng lên xe tải/Container 40HC từ trục QL60.',
+      'Trang bị 01 xe nâng điện đứng lái 1,5 tấn mới 100% (155 tr) + 02 xe nâng tay thấp 2,5 tấn Niuli không phát thải khói dầu.',
       'Cửa cuốn công nghiệp kết nối trực tiếp Khu 5, tách biệt 100% khỏi lối nhập vỏ thô Khu 1.'
     ],
     rationale: 'Quy mô 120 m² (8,0% — 16m × 7,5m) khớp chuẩn chiều dài thùng Container 40HC và bán kính quay xe nâng điện.'

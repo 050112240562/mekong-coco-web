@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sa bàn 3D Nhà máy Mekong Coco Chips 1.500 m² — Châu Thành, Bến Tre</title>
-  <meta name="description" content="Sa bàn 3D tương tác 3 cấp độ zoom (Mục 3.1 Toàn cảnh bên ngoài -> Mục 3.2 & 3.4 Phân xưởng 7 phân khu 5S -> Mục 3.3 Máy móc thiết bị & CAPEX 2.860 triệu VNĐ) — CÔNG TY TNHH NÔNG NGHIỆP CÔNG NGHỆ CAO MEKONG COCO." />
+  <title>Sa bàn 3D Nhà máy Mekong Coco Chips 1.500 m² — Xã Châu Thành, Vĩnh Long</title>
+  <meta name="description" content="Sa bàn 3D tương tác 3 cấp độ zoom (Mục 3.1 Toàn cảnh bên ngoài -> Mục 3.2 & 3.4 Phân xưởng 7 phân khu 5S -> Mục 3.3 Máy móc thiết bị & CAPEX 2.341 triệu VNĐ) — CÔNG TY TNHH MẢNH DỪA MEKONG." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -184,7 +184,7 @@
           </span>
         </div>
         <div id="brand-sub" class="text-[10px] text-slate-300/85 font-medium truncate">
-          CÔNG TY TNHH NNCNC MEKONG COCO · Châu Thành, Bến Tre
+          CÔNG TY TNHH MẢNH DỪA MEKONG · Châu Thành, Vĩnh Long (Bến Tre cũ)
         </div>
       </div>
     </div>
@@ -255,11 +255,11 @@
       <div class="ios-glass ios-text-crisp inline-flex items-center gap-2.5 px-3.5 py-2 rounded-2xl text-slate-950">
         <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 shrink-0"></span>
         <div id="hud-pill-metrics" class="flex items-center gap-2 text-xs whitespace-nowrap">
-          <span class="font-extrabold text-slate-900">Châu Thành, Bến Tre</span>
+          <span class="font-extrabold text-slate-900">Châu Thành, Vĩnh Long</span>
           <span class="text-slate-500 font-bold">·</span>
           <span class="font-extrabold text-amber-950 bg-amber-200/80 px-1.5 py-0.5 rounded-md tabular-nums">1.500 m²</span>
           <span class="hidden sm:inline text-slate-300">·</span>
-          <span class="hidden sm:inline text-forest font-bold tabular-nums">25 tr/tháng × 6 năm</span>
+          <span class="hidden sm:inline text-forest font-bold tabular-nums">48 tr/tháng × 6 năm</span>
         </div>
         <button
           id="reopen-sidebar-btn"
@@ -284,7 +284,7 @@
             CẤP ĐỘ 1 · MỤC 3.1 ĐỊA ĐIỂM DỰ ÁN
           </div>
           <h2 id="panel-main-title" class="font-display font-bold text-base text-white leading-snug mt-0.5">
-            Huyện Châu Thành, tỉnh Bến Tre
+            Xã Châu Thành, tỉnh Vĩnh Long
           </h2>
         </div>
         <button id="collapse-sidebar-btn" type="button" class="p-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white transition shrink-0 mt-0.5" title="Thu gọn bảng thông tin để xem toàn màn hình">
@@ -339,7 +339,7 @@
       <!-- Crisp Bright White Presentation Caption Pill -->
       <div id="tour-caption-pill" class="ios-glass ios-text-crisp px-4 py-1.5 rounded-full text-slate-950 text-[11px] sm:text-xs font-semibold text-center max-w-[760px]">
         <span id="tour-caption-badge" class="font-extrabold text-forest mr-1.5">1/4 Toàn cảnh:</span>
-        <span id="tour-caption-text">Vệ tinh KCN Giao Long (Châu Thành, Bến Tre) — khuôn viên 1.500 m² giáp sông &amp; trục QL60.</span>
+        <span id="tour-caption-text">Xã Châu Thành, Vĩnh Long (Bến Tre cũ) — khuôn viên 1.500 m² giáp sông &amp; trục QL60.</span>
       </div>
 
       <!-- Main Bright White Control Dock -->
@@ -1108,8 +1108,8 @@
     function showMachineDetailCard(item) {
       const s = t();
       const lm = getMachineLocalized(item, currentLang);
-      const shareEquip = formatPct((item.cost / 1710) * 100, currentLang);
-      const shareCapex = formatPct((item.cost / 2860) * 100, currentLang);
+      const shareEquip = formatPct((item.cost / 1387) * 100, currentLang);
+      const shareCapex = formatPct((item.cost / 2341) * 100, currentLang);
       const idx = MACHINERY_LIST.findIndex((m) => m.id === item.id);
       const prevEq = MACHINERY_LIST[(idx - 1 + MACHINERY_LIST.length) % MACHINERY_LIST.length];
       const nextEq = MACHINERY_LIST[(idx + 1) % MACHINERY_LIST.length];

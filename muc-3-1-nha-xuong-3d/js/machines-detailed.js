@@ -24,8 +24,8 @@ export const MACHINERY_LIST = [
     id: 'eq-1',
     num: 1,
     code: 'M1',
-    name: '2 Máy cắt vỏ dừa 500 kg/h',
-    cost: 190,
+    name: '2 Máy băm – cắt xơ dừa có vít tải Bình Quân B500-VT',
+    cost: 143.12,
     zoneId: 2,
     zoneName: 'Khu 2 · Phân xưởng Cắt – Sàng – Sấy',
     target: { x: 4.2, y: 1.8, z: -14.6 },
@@ -34,22 +34,22 @@ export const MACHINERY_LIST = [
     ringRadius: 4.6,
     parts: [
       { label: 'Phễu nạp vỏ thô', pos: [2.6, 3.3, -17.4] },
-      { label: 'Buồng dao hợp kim SKD11', pos: [4.6, 2.3, -11.8] },
-      { label: 'Động cơ 7,5 kW & Puly', pos: [5.6, 1.9, -15.8] },
-      { label: 'Tủ điện điều khiển', pos: [1.4, 2.2, -14.6] }
+      { label: 'Buồng dao B500-VT & mặt sàng', pos: [4.6, 2.3, -11.8] },
+      { label: 'Động cơ 3 pha 18,5 kW', pos: [5.6, 1.9, -15.8] },
+      { label: 'Vít tải xả liệu tích hợp', pos: [1.4, 2.2, -14.6] }
     ],
     specs: [
-      '02 máy chạy song song (95 triệu/máy, motor 7,5 kW), tổng năng suất 1.000 kg vỏ/giờ — có dự phòng khi dừng mài dao mỗi 5 giờ.',
-      'Buồng dao hợp kim SKD11 cắt hạt Coco Chips đồng đều (8–15 mm, 15–25 mm, 20–30 mm), hạn chế tối đa xơ nát.',
-      'Trang bị tủ điều khiển khởi động từ, nút dừng khẩn cấp E-Stop & hộp che dây curoa đạt chuẩn an toàn.'
+      '02 máy Bình Quân B500-VT chạy song song (71,56 triệu/máy, động cơ 3 pha 18,5 kW), tích hợp vít tải xả liệu & mặt sàng định cỡ hạt.',
+      'Bố trí vận hành luân phiên để mài sắc lưỡi dao định kỳ, cắt chuẩn cỡ chip 1–2 cm & 2–3 cm cho công suất 1.000 tấn/năm.',
+      'Đầu tư mới 100% có hóa đơn VAT & hồ sơ kỹ thuật hợp lệ phục vụ trích khấu hao 5 năm và thẩm định tín dụng.'
     ]
   },
   {
     id: 'eq-2',
     num: 2,
     code: 'M2',
-    name: 'Hệ thống băng tải cấp liệu & trung chuyển',
-    cost: 90,
+    name: '2 Băng tải cao su lòng máng công nghiệp dài 6 m (B600)',
+    cost: 76,
     zoneId: 2,
     zoneName: 'Khu 1 → Khu 2 · Tuyến cấp liệu tự động',
     target: { x: 10.6, y: 2.2, z: -14.6 },
@@ -57,22 +57,22 @@ export const MACHINERY_LIST = [
     pinPos: { x: 10.6, y: 4.6, z: -14.6 },
     ringRadius: 4.0,
     parts: [
-      { label: 'Băng cao su gân V chống trượt', pos: [10.4, 2.7, -14.6] },
+      { label: 'Băng cao su lòng máng B600', pos: [10.4, 2.7, -14.6] },
       { label: 'Dòng chip cấp liên tục', pos: [12.4, 3.2, -14.6] },
-      { label: 'Khung giàn thép sơn tĩnh điện', pos: [8.8, 1.6, -13.6] }
+      { label: 'Khung thép định hình & giảm tốc', pos: [8.8, 1.6, -13.6] }
     ],
     specs: [
-      'Băng tải nghiêng mặt cao su gân V chống trượt tích hợp biến tần đồng tốc với 02 máy cắt vỏ dừa.',
-      'Tự động hóa khâu chuyển liệu liên hoàn từ máy cắt lên cửa nạp sàng lồng quay 3 tầng, cắt giảm nhân công xúc thủ công.',
-      'Thành chắn hai bên hạn chế rơi vãi chip & bụi xơ ra nền xưởng.'
+      '02 bộ băng tải cao su lòng máng Trường Thọ khổ băng B600 dài 6 m, khung thép định hình & motor giảm tốc (38 triệu/bộ).',
+      'Tự động hóa khâu trung chuyển liên hoàn giữa máy băm B500-VT, sàng lồng quay 3 tầng và cụm ngâm rửa.',
+      'Kết cấu lòng máng chống rơi vãi mảnh dừa chip và hạn chế phát tán bụi xơ ra nền phân xưởng.'
     ]
   },
   {
     id: 'eq-3',
     num: 3,
     code: 'M3',
-    name: 'Máy sàng lồng quay phân loại 3 tầng',
-    cost: 145,
+    name: 'Máy sàng lồng quay phân loại 3 tầng công nghiệp (4,0 kW)',
+    cost: 75,
     zoneId: 2,
     zoneName: 'Khu 2 · Phân xưởng Cắt – Sàng – Sấy',
     target: { x: 19.2, y: 2.4, z: -14.6 },
@@ -80,23 +80,23 @@ export const MACHINERY_LIST = [
     pinPos: { x: 19.2, y: 5.2, z: -14.6 },
     ringRadius: 4.6,
     parts: [
-      { label: 'Lồng lưới 3 tầng (nhìn xuyên)', pos: [19.2, 3.8, -14.6] },
-      { label: 'Máng tách mụn/xơ (22%)', pos: [17.8, 1.4, -12.6] },
-      { label: 'Đầu xả Coco Chips sạch (68%)', pos: [22.8, 1.9, -14.6] },
+      { label: 'Lồng sàng 3 tầng 4,0 kW', pos: [19.2, 3.8, -14.6] },
+      { label: 'Máng tách mụn < 3 mm (22%)', pos: [17.8, 1.4, -12.6] },
+      { label: 'Đầu xả Coco Chips chuẩn (68%)', pos: [22.8, 1.9, -14.6] },
       { label: 'Chụp hút bụi nối Cyclone', pos: [19.2, 4.7, -16.0] }
     ],
     specs: [
-      'Lồng sàng quay 3 tầng lưới thép đục lỗ tách chuẩn 68% Coco Chips đúng cỡ khỏi 22% mụn dừa & chỉ xơ dài.',
-      'Trang bị thanh chổi cước tự làm sạch mắt lưới chống bít tắc khi chạy liên tục 8 giờ/ca.',
-      'Mụn/xơ thu hồi được tách gọn: 90 kg/tấn cấp đốt lò sấy sinh khối nội bộ, phần dư đóng bao bán phụ thu.'
+      'Lồng sàng quay 3 tầng công nghiệp SUNSAY (động cơ 4,0 kW, 75 triệu) tách riêng hạt mụn mịn (< 3 mm) và xơ sợi rời khỏi chip tiêu chuẩn.',
+      'Thu hồi chuẩn 68% Coco Chips sạch + 22% phụ phẩm (40% = 133 tấn/năm cấp đốt lò sấy; 60% = 190 tấn/năm đóng bao bán thương mại).',
+      'Giảm tối đa cặn mịn lơ lửng đi vào bể ngâm xả EC kế tiếp, giúp tiết kiệm nước ngọt và tránh tắc lọc.'
     ]
   },
   {
     id: 'eq-4',
     num: 4,
     code: 'M4',
-    name: 'Máy rửa đảo trục vít & Máy ép vắt tách nước',
-    cost: 190,
+    name: 'Máy ép vắt tách nước trục vít liên tục công nghiệp (7,5 kW)',
+    cost: 165,
     zoneId: 3,
     zoneName: 'Khu 3 · Khu 4 Bể ngâm xả EC (105,6 m³)',
     target: { x: 26.8, y: 1.7, z: -0.6 },
@@ -104,23 +104,23 @@ export const MACHINERY_LIST = [
     pinPos: { x: 26.8, y: 4.2, z: 0.4 },
     ringRadius: 4.4,
     parts: [
-      { label: 'Trục vít xoắn Inox 304', pos: [24.8, 2.2, 0.4] },
-      { label: 'Giàn phun xả hạ EC', pos: [24.8, 3.0, 0.4] },
-      { label: 'Máy ép vắt giảm 40% ẩm', pos: [29.2, 2.3, 0.4] },
-      { label: 'Hệ 4 bể ngâm & van tuần hoàn', pos: [26.8, 2.5, -4.6] }
+      { label: 'Trục vít Inox chống ăn mòn tannin', pos: [24.8, 2.2, 0.4] },
+      { label: 'Buồng lưới ép tách nước', pos: [24.8, 3.0, 0.4] },
+      { label: 'Động cơ 7,5 kW (ép 35–40% ẩm)', pos: [29.2, 2.3, 0.4] },
+      { label: 'Hệ 4 bể ngâm 105,6m³ & tuần hoàn', pos: [26.8, 2.5, -4.6] }
     ],
     specs: [
-      'Toàn bộ thân máy & trục vít chế tạo bằng Inox 304 chống ăn mòn muối/chát; rửa đảo cưỡng bức hạ EC < 0,5 mS/cm.',
-      'Máy ép vắt tách nước cơ học giảm nhanh 40% ẩm tự do sau ngâm 36–48h trước khi đưa vào nhà vòm phơi PE UV.',
-      'Kết nối đồng bộ với cụm 4 bể ngâm 105,6 m³, hồ trữ nước ngọt HDPE 150 m³ & hệ bơm tuần hoàn tiết kiệm 65% nước.'
+      'Máy ép vắt tách nước trục vít liên tục công nghiệp Việt An (động cơ 7,5 kW, 165 triệu), trục vít Inox chống ăn mòn muối & chất chát (tannin).',
+      'Ép tách cơ học nhanh 35–40% lượng nước tự do sau ngâm xả 36–48h (đạt EC ≤ 0,5 mS/cm; Ca-Buffered ≤ 0,3 mS/cm) trước khi trải phơi nhà vòm PE.',
+      'Kết nối đồng bộ với cụm 4 bể ngâm 105,6 m³, bể lắng 14,4 m³ & hồ HDPE 150 m³ tuần hoàn tiết kiệm 60–65% nước ngọt.'
     ]
   },
   {
     id: 'eq-5',
     num: 5,
     code: 'M5',
-    name: 'Hệ thống Máy sấy thùng quay đốt sinh khối',
-    cost: 380,
+    name: 'Hệ thống máy sấy thùng quay đốt sinh khối 500 kg/giờ (SUNSAY)',
+    cost: 340,
     zoneId: 2,
     zoneName: 'Khu 2 · Góc Đông tách biệt nguồn cháy',
     target: { x: 30.0, y: 2.5, z: -16.8 },
@@ -129,22 +129,22 @@ export const MACHINERY_LIST = [
     ringRadius: 5.2,
     parts: [
       { label: 'Lò đốt sinh khối (xơ dừa)', pos: [25.6, 2.8, -16.8] },
-      { label: 'Thùng quay sấy 75–85°C', pos: [31.2, 3.5, -16.8] },
+      { label: 'Trống quay sấy 500 kg/h (75–85°C)', pos: [31.2, 3.5, -16.8] },
       { label: 'Vành đỡ & Con lăn truyền động', pos: [30.2, 1.3, -15.2] },
-      { label: 'Ống khói thoát hơi ẩm', pos: [34.4, 5.8, -19.2] }
+      { label: 'Cyclone thu bụi & dập tàn lửa', pos: [34.4, 5.8, -19.2] }
     ],
     specs: [
-      'Hạng mục giá trị lớn nhất (380 triệu — 22,2% CAPEX máy móc), công suất 550–700 kg/giờ, nhiệt kiểm soát 75–85°C.',
-      'Chi phí nhiên liệu nhiệt = 0 đ nhờ đốt chính 90 kg phụ phẩm xơ dừa sàng lọt nội bộ trong nhà máy.',
-      'Chốt độ ẩm chuẩn 12–15% & tiệt trùng nhiệt diệt tuyến trùng/nấm mốc (điều kiện bắt buộc cấp chứng thư Phytosanitary).'
+      'Hạng mục máy giá trị lớn nhất (340 triệu — 24,5% CAPEX máy móc): trọn bộ trống quay, lò đốt sinh khối, quạt hút nhiệt, cyclone & tủ điện.',
+      'Tận dụng 133 tấn phụ phẩm mụn/xơ nội bộ làm nhiên liệu đốt, sấy 75–85°C trong 25–30 phút đưa độ ẩm về đồng đều 14–17%.',
+      'Tiệt trùng nhiệt diệt bào tử nấm & tuyến trùng chuẩn Phytosanitary; lắp bộ dập tàn lửa màng nước tại ống khói đạt quy định PCCC.'
     ]
   },
   {
     id: 'eq-6',
     num: 6,
     code: 'M6',
-    name: 'Máy ép kiện thủy lực khối 5kg tự động 2 khuôn 150 tấn',
-    cost: 365,
+    name: 'Máy ép khối thủy lực công nghiệp 5 kg (100–120 tấn, PLC)',
+    cost: 280,
     zoneId: 5,
     zoneName: 'Khu 5 · Khu Máy ép & Kho thành phẩm',
     target: { x: -6.2, y: 2.8, z: 14.8 },
@@ -152,23 +152,23 @@ export const MACHINERY_LIST = [
     pinPos: { x: -6.2, y: 6.8, z: 14.8 },
     ringRadius: 4.5,
     parts: [
-      { label: 'Xi-lanh thủy lực 150 tấn', pos: [-6.2, 6.2, 14.8] },
-      { label: '2 Khuôn nén khối 5kg tự động', pos: [-6.2, 2.5, 14.8] },
-      { label: 'Trạm nguồn dầu thủy lực', pos: [-3.2, 2.1, 17.2] },
-      { label: 'Băng con lăn ra viên 5kg', pos: [-10.4, 1.8, 14.8] }
+      { label: 'Xi-lanh thủy lực 100–120 tấn', pos: [-6.2, 6.2, 14.8] },
+      { label: 'Khuôn nén khối 30×30×15 cm (5kg)', pos: [-6.2, 2.5, 14.8] },
+      { label: 'Động cơ 18,5–22 kW & trạm dầu', pos: [-3.2, 2.1, 17.2] },
+      { label: 'Tủ PLC bán tự động & băng lăn', pos: [-10.4, 1.8, 14.8] }
     ],
     specs: [
-      'Lực ép 150 tấn, motor 22 kW, năng suất 750–900 kg/giờ; vận hành 2 khuôn luân phiên tạo viên 30×30×15 cm (5,0 kg).',
-      'Tỷ lệ nén chặt 5:1 giúp tối ưu tải trọng container 40HC đi biển, độ nở hồi nước đạt ~75L/khối.',
-      'Tích hợp trạm nguồn dầu thủy lực đồng hồ áp suất & băng con lăn Inox trượt viên nén trực tiếp sang khâu đóng gói.'
+      'Lực ép 100–120 tấn (Thủy Lực Việt, 280 triệu), động cơ 18,5–22 kW, tủ PLC bán tự động ép khối quy cách 30×30×15 cm (5,0 kg ± 0,2 kg).',
+      'Tỷ lệ nén chặt ~5:1 tối ưu tải trọng container 40HC đi biển; độ nở đạt 58–62L/khối (Low EC) và 60–65L/khối (Ca-Buffered).',
+      'Kiểm soát độ ẩm đầu vào 14–17% trước khi ép giúp tránh nấm mốc và trương nở phá vỡ bao bì khi đi biển dài ngày.'
     ]
   },
   {
     id: 'eq-7',
     num: 7,
     code: 'M7',
-    name: 'Xe nâng điện đứng lái 1,5 tấn mới 100% + 2 xe nâng tay',
-    cost: 165,
+    name: 'Xe nâng điện đứng lái 1,5 tấn & 02 xe nâng tay 2,5 tấn Niuli',
+    cost: 163.4,
     zoneId: 7,
     zoneName: 'Khu 7 · Đường xe nâng & Sân Container 40HC',
     target: { x: -16.2, y: 1.5, z: 3.8 },
@@ -176,25 +176,25 @@ export const MACHINERY_LIST = [
     pinPos: { x: -16.2, y: 4.6, z: 3.4 },
     ringRadius: 3.6,
     parts: [
-      { label: 'Xe nâng điện Heli/Hangcha 1,5T', pos: [-16.2, 2.7, 3.4] },
+      { label: 'Xe nâng điện đứng lái 1,5T (155 tr)', pos: [-16.2, 2.7, 3.4] },
       { label: 'Đèn xoay cảnh báo an toàn', pos: [-16.2, 3.5, 3.4] },
       { label: 'Càng nâng kiện pallet ISPM 15', pos: [-17.8, 1.9, 2.1] },
-      { label: '02 Xe nâng tay thủy lực', pos: [-15.8, 1.4, 5.8] }
+      { label: '02 Xe nâng tay 2,5T Niuli (8,4 tr)', pos: [-15.8, 1.4, 5.8] }
     ],
     specs: [
-      '01 xe nâng điện đứng lái 1,5 tấn mới 100% (Heli/Hangcha, 155 triệu) có đủ hóa đơn VAT & CO/CQ hợp lệ vay vốn ngân hàng.',
-      'Bán kính quay nhỏ giúp chui trực tiếp vào thùng Container 40HC; chạy điện 100% không xả khói dầu vào kho sạch.',
-      'Kèm 02 xe nâng tay thủy lực (10 triệu) di chuyển linh hoạt các pallet khối 5kg bên trong Khu 5.'
+      '01 xe nâng điện đứng lái 1,5 tấn mới 100% (155,0 triệu) + 02 xe nâng tay thấp 2,5 tấn Niuli (4,20 triệu/xe) = 163,40 triệu VNĐ.',
+      'Bán kính quay nhỏ giúp chui trực tiếp vào thùng Container 40HC; chạy điện 100% không xả khói dầu vào kho thành phẩm sạch.',
+      'Đầy đủ hóa đơn VAT & hồ sơ CO/CQ hợp lệ phục vụ trích khấu hao 5 năm và thẩm định tài sản bảo đảm ngân hàng.'
     ]
   },
   {
     id: 'eq-8',
     num: 8,
     code: 'M8',
-    name: 'Cụm đóng gói / Hút bụi Cyclone / Phòng QC Lab & 8 CCTV',
-    cost: 185,
+    name: 'Cyclone 5,5 kW · Đóng gói/Cân/PCCC · Phòng QC Lab & 8 CCTV',
+    cost: 144.48,
     zoneId: 6,
-    zoneName: 'Khu 2 (Cyclone) · Khu 5 (Đóng gói) · Khu 6 (QC Lab)',
+    zoneName: 'Khu 2 (Cyclone) · Khu 5 (Đóng gói/PCCC) · Khu 6 (QC/CCTV)',
     target: { x: -7.2, y: 1.8, z: 1.6 },
     camPos: { x: -16.4, y: 8.8, z: 10.4 },
     pinPos: { x: -7.2, y: 5.2, z: 1.8 },
@@ -204,15 +204,15 @@ export const MACHINERY_LIST = [
       { x: -13.6, z: 14.8, r: 2.8 }
     ],
     parts: [
-      { label: 'Bàn Lab Hanna đo EC/pH & Ẩm', pos: [-4.6, 2.2, 0.2] },
-      { label: 'Màn hình 8 Camera CCTV', pos: [-9.8, 2.8, -1.8] },
-      { label: 'Máy quấn màng PE & Cân 1T', pos: [-13.6, 3.2, 14.8] },
-      { label: 'Tháp hút bụi Cyclone (42 tr)', pos: [13.8, 5.4, -19.6] }
+      { label: 'Hanna HI98331/98304/98107 & TK-100W', pos: [-4.6, 2.2, 0.2] },
+      { label: '8 Camera Hikvision 2MP & 2 Lenovo V15', pos: [-9.8, 2.8, -1.8] },
+      { label: 'BS-4525 · KZB-I · NP-7A · Yaohua 1T · PCCC', pos: [-13.6, 3.2, 14.8] },
+      { label: 'Quạt hút bụi Cyclone 5,5 kW (22 tr)', pos: [13.8, 5.4, -19.6] }
     ],
     specs: [
-      'Tháp hút bụi Cyclone công nghiệp (42 triệu) kết nối ống hút trực tiếp từ máy cắt & sàng, chống cháy nổ bụi xơ dừa.',
-      'Cụm đóng gói & cân sàn 1 tấn nối ERP (60 triệu): quấn màng PE chống ẩm đi biển 30–45 ngày & cân kiểm soát hao hụt ca.',
-      'Phòng QC/Lab thiết bị Hanna + máy in tem QR COA & hệ 08 camera CCTV (83 triệu) giám sát PCCC kho vỏ khô & xuất cont.'
+      'Hệ thống quạt hút lọc bụi Cyclone túi vải 5,5 kW / 7,5 HP (22,00 tr) thu hồi bụi tại khu máy băm – sàng đạt QCVN 02:2019/BYT.',
+      'Đóng gói, Cân & PCCC (56,96 tr): Máy co màng BS-4525 (18,5 tr), máy đóng đai KZB-I (8 tr), máy may bao Newlong NP-7A (7,9 tr), cân sàn 1T Yaohua XK3190-A12E (7,2 tr), bơm chữa cháy Honda WB30XT (12 tr) & 12 bình ABC 4kg MFZL4 (3,36 tr).',
+      'QC/Lab, IT & An ninh (65,52 tr): Bộ đo Hanna HI98331/98304/98107 + ẩm TK-100W & cân Lab (10,4 tr), 2 laptop Lenovo V15 G4 + máy in QR Xprinter XP-350B (31,23 tr), 8 camera Hikvision 2MP & nội thất VP (23,89 tr).'
     ]
   }
 ];
